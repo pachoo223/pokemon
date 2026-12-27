@@ -4,4 +4,4 @@ GB / GBC / GBA / NDS / 3DS / Switch 全部本傳版本互動攻略：按章節 t
 
 離線 PWA：第一次開完之後會快取全部內容，冇網都用到；進度只存喺自己部機嘅瀏覽器（localStorage），唔會上傳。iPhone 用 Safari 開，撳「分享 → 加入主畫面」就可以好似 app 咁用。
 
-攻略資料來源見頁尾（Serebii、Bulbapedia、神奇寶貝百科等）；盒繪為各版本官方盒繪，版權屬任天堂／Game Freak／Creatures Inc.，只作個人攻略索引用途。
+攻略資料來源見頁尾（Serebii、Bulbapedia、神奇寶貝百科等）；盒繪來自神奇寶貝百科（52poke）各遊戲條目嘅正式包裝正面圖，版權屬任天堂／Game Freak／Creatures Inc.，只作個人攻略索引用途。
